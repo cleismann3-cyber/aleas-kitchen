@@ -1,6 +1,17 @@
 
 <!DOCTYPE html>
 <html lang="de">
+    <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#A8B5A2">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<meta name="apple-mobile-web-app-title" content="Alea's Kitchen">
+
+<link rel="apple-touch-icon" href="icon-192.png">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -271,5 +282,19 @@ function showPage(pageId) {
     <script src="export.js"></script>
     <script src="editor.js"></script>
     <script src="backup.js"></script>
+    <script>
+    if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+            navigator.serviceWorker
+                .register("./sw.js")
+                .then(registration => {
+                    console.log("Offline-Funktion aktiviert.");
+                })
+                .catch(error => {
+                    console.error("Service Worker Fehler:", error);
+                });
+        });
+    }
+</script>
 </body>
 </html>
