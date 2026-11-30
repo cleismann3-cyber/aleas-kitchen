@@ -557,3 +557,85 @@ renderRecipeDetail = function () {
 };
 
 renderPlanner();
+
+const originalOpenMealDialog = openMealDialog;
+
+openMealDialog = function (...args) {
+    originalOpenMealDialog(...args);
+
+    const dialog = document.getElementById("meal-dialog");
+
+    if (!dialog) return;
+
+    const select = dialog.querySelector("#meal-recipe");
+    const selectedValue = select.value;
+
+    const sortedOptions = Array.from(select.options)
+        .sort((a, b) =>
+            a.text.localeCompare(b.text, "de")
+        );
+
+    select.replaceChildren(...sortedOptions);
+    select.value = selectedValue;
+
+    const searchLabel = document.createElement("label");
+    searchLabel.htmlFor = "meal-search";
+    searchLabel.textContent = "Rezept suchen";
+
+    const searchInput = document.createElement("input");
+    searchInput.id = "meal-search";
+    searchInput.type = "search";
+    searchInput.placeholder = "Rezeptname eingeben ...";
+    searchInput.autocomplete = "off";
+
+    const recipeLabel = dialog.querySelector(
+        'label[for="meal-recipe"]'
+    );
+
+    recipeLabel.before(searchLabel, searchInput);
+
+    select.size = Math.min(5, sortedOptions.length);
+    select.style.height = "auto";
+
+    searchInput.addEventListener("input", () => {
+        const query = searchInput.value
+            .trim()
+            .toLocaleLowerCase("de");
+
+        const previousValue = select.value;
+
+        const matches = sortedOptions.filter(option =>
+            option.text.toLocaleLowerCase("de")
+                .includes(query)
+        );
+
+        select.replaceChildren(...matches);
+
+        if (matches.length === 0) {
+            const empty = new Option(
+                "Keine passenden Rezepte", ""
+            );
+
+            empty.disabled = true;
+            empty.selected = true;
+            select.appendChild(empty);
+        } else {
+            select.value = matches.some(
+                option => option.value === previousValue
+            ) ? previousValue : matches[0].value;
+        }
+
+        select.size = Math.max(
+            2, Math.min(5, matches.length)
+        );
+
+        dialog.querySelector(
+            'button[type="submit"]'
+        ).disabled = matches.length === 0;
+
+        if (select.value !== previousValue) {
+            select.dispatchEvent(new Event("change"));
+        }
+    });
+};
+
