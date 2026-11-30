@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "tomaten-spinat-pasta",
+    "name": "Cremige Tomaten-Spinat-Pasta",
+    "description": "Eine schnelle, cremige Pasta mit frischen Tomaten und Babyspinat.",
+    "image": "",
+    "time": 20,
+    "cost": 1.80,
+    "portions": 2,
+    "categories": ["Mittagessen", "Abendessen"],
+    "tags": ["Wenige Zutaten"],
+    "ingredients": [
+      {"name": "Pasta", "amount": 250, "unit": "g", "category": "Vorratsprodukte"},
+      {"name": "Cherrytomaten", "amount": 200, "unit": "g", "category": "Obst & Gemüse"},
+      {"name": "Babyspinat", "amount": 100, "unit": "g", "category": "Obst & Gemüse"},
+      {"name": "Sahne", "amount": 150, "unit": "ml", "category": "Kühlregal"},
+      {"name": "Knoblauch", "amount": 2, "unit": "Zehen", "category": "Obst & Gemüse"},
+      {"name": "Olivenöl", "amount": 2, "unit": "EL", "category": "Vorratsprodukte"}
+    ],
+    "instructions": [
+      "Pasta nach Packungsanleitung kochen.",
+      "Knoblauch hacken und Tomaten halbieren.",
+      "Knoblauch und Tomaten in Olivenöl anbraten.",
+      "Spinat und Sahne hinzugeben und kurz köcheln lassen.",
+      "Pasta unterheben und nach Geschmack würzen."
+    ],
+    "nutrition": {
+      "calories": 790,
+      "protein": 20,
+      "carbs": 96,
+      "fat": 35
+    },
+    "source": ""
+  },
+  {
+    "id": "kichererbsen-kokos-curry",
+    "name": "Kichererbsen-Kokos-Curry",
+    "description": "Ein aromatisches, veganes Curry mit cremiger Kokosmilch und Reis.",
+    "image": "",
+    "time": 25,
+    "cost": 2.10,
+    "portions": 2,
+    "categories": ["Mittagessen", "Abendessen"],
+    "tags": ["Vegan", "Meal Prep"],
+    "ingredients": [
+      {"name": "Kichererbsen", "amount": 240, "unit": "g", "category": "Vorratsprodukte"},
+      {"name": "Kokosmilch", "amount": 200, "unit": "ml", "category": "Vorratsprodukte"},
+      {"name": "Reis", "amount": 150, "unit": "g", "category": "Vorratsprodukte"},
+      {"name": "Knoblauch", "amount": 2, "unit": "Zehen", "category": "Obst & Gemüse"},
+      {"name": "Zwiebeln", "amount": 1, "unit": "Stück", "category": "Obst & Gemüse"},
+      {"name": "Currypulver", "amount": 2, "unit": "TL", "category": "Gewürze"},
+      {"name": "Olivenöl", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"}
+    ],
+    "instructions": [
+      "Reis nach Packungsanleitung kochen.",
+      "Zwiebel und Knoblauch klein schneiden.",
+      "Beides in Olivenöl anbraten und Currypulver hinzufügen.",
+      "Abgetropfte Kichererbsen und Kokosmilch hinzugeben.",
+      "Etwa 15 Minuten köcheln lassen und mit Reis servieren."
+    ],
+    "nutrition": {
+      "calories": 690,
+      "protein": 17,
+      "carbs": 90,
+      "fat": 29
+    },
+    "source": ""
+  },
+  {
+    "id": "beeren-overnight-oats",
+    "name": "Beeren Overnight Oats",
+    "description": "Ein fruchtiges Frühstück, das sich wunderbar am Vorabend vorbereiten lässt.",
+    "image": "",
+    "time": 10,
+    "cost": 1.50,
+    "portions": 2,
+    "categories": ["Frühstück"],
+    "tags": ["Meal Prep", "Proteinreich", "Wenige Zutaten"],
+    "ingredients": [
+      {"name": "Haferflocken", "amount": 100, "unit": "g", "category": "Vorratsprodukte"},
+      {"name": "Hafermilch", "amount": 200, "unit": "ml", "category": "Vorratsprodukte"},
+      {"name": "Skyr", "amount": 200, "unit": "g", "category": "Kühlregal"},
+      {"name": "Beeren", "amount": 150, "unit": "g", "category": "Obst & Gemüse"},
+      {"name": "Ahornsirup", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"},
+      {"name": "Chiasamen", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"}
+    ],
+    "instructions": [
+      "Haferflocken, Hafermilch, Skyr und Chiasamen vermischen.",
+      "Mit Ahornsirup süßen.",
+      "Auf zwei verschließbare Gläser verteilen.",
+      "Über Nacht im Kühlschrank ziehen lassen.",
+      "Am nächsten Morgen mit Beeren garnieren."
+    ],
+    "nutrition": {
+      "calories": 395,
+      "protein": 20,
+      "carbs": 54,
+      "fat": 10
+    },
+    "source": ""
+  }
+]
