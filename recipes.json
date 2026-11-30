@@ -100,4 +100,143 @@
     },
     "source": ""
   }
+
+,
+{
+    "id": "butter-kichererbsen-curry",
+    "name": "Indisches Butter-Kichererbsen-Curry mit Basmatireis",
+    "description": "Kichererbsen in einer samtigen Tomaten-Sahne-Soße mit aromatischen indischen Gewürzen, frischem Koriander und lockerem Basmatireis.",
+    "image": "",
+    "time": 30,
+    "cost": 2.00,
+    "portions": 4,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "tags": [
+        "Meal Prep"
+    ],
+    "ingredients": [
+        {
+            "name": "Basmatireis",
+            "amount": 300,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Butter",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Kichererbsen",
+            "amount": 540,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Rote Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 2,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frischer Ingwer",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Tomatenmark",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Kurkuma",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Kreuzkümmel",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Koriander, gemahlen",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chilipulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Garam Masala",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Gehackte Tomaten",
+            "amount": 400,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sahne",
+            "amount": 125,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Zitrone",
+            "amount": 0.5,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frischer Koriander",
+            "amount": 0.5,
+            "unit": "Bund",
+            "category": "Obst & Gemüse"
+        }
+    ],
+    "instructions": [
+        "Den Basmatireis gründlich waschen und nach Packungsanleitung garen.",
+        "Die rote Zwiebel würfeln, den Knoblauch fein hacken und den Ingwer reiben. Die Kichererbsen abtropfen lassen und gründlich abspülen. Die Mengenangabe bezieht sich auf das Abtropfgewicht.",
+        "Die Butter in einer großen Pfanne erhitzen und die Zwiebel darin etwa 5 bis 6 Minuten glasig anschwitzen.",
+        "Knoblauch und Ingwer hinzufügen und eine weitere Minute anbraten. Anschließend Tomatenmark, Kurkuma, Kreuzkümmel, gemahlenen Koriander, Chilipulver, Garam Masala und Salz unterrühren und kurz mitrösten.",
+        "Die gehackten Tomaten hinzufügen. Wer eine besonders samtige Soße bevorzugt, kann diese vor dem Hinzufügen der Kichererbsen pürieren.",
+        "Die Kichererbsen unterrühren und das Curry etwa 10 Minuten bei mittlerer bis niedriger Hitze köcheln lassen.",
+        "Die Sahne und den Saft der halben Zitrone unterrühren. Alternativ kann die Sahne durch Kokosmilch ersetzt werden. Das Curry bei niedriger Hitze erwärmen und abschmecken.",
+        "Den Basmatireis auf Tellern verteilen, das Curry darauf anrichten und mit frisch gehacktem Koriander garnieren."
+    ],
+    "nutrition": {
+        "calories": 610,
+        "protein": 17,
+        "carbs": 86,
+        "fat": 20
+    },
+    "source": "https://vm.tiktok.com/ZGd4YAe2X/"
+}
 ]
