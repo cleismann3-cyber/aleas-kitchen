@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F1E7">
+<title>Alea's Kitchen</title>
+
+<style>
+:root {
+    --sage: #A8B5A2;
+    --cream: #F5F1E7;
+    --green: #354C39;
+    --sand: #DED3C2;
+    --white: #FFFEFA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--green);
+    font-family: -apple-system, BlinkMacSystemFont, 
+                 "Segoe UI", sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px 25px;
+}
+
+.logo {
+    font-size: 32px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: #75846D;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+main {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px 20px 120px;
+}
+
+.welcome {
+    background: var(--sage);
+    border-radius: 24px;
+    padding: 30px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 28px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 20px;
+    box-shadow: 0 4px 20px #354C3908;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.primary-button {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 14px;
+    margin-top: 10px;
+}
+
+nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    background: var(--white);
+    border-top: 1px solid var(--sand);
+    padding: 12px 4px;
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: #75846D;
+    font-size: 11px;
+    flex: 1;
+    padding: 8px 0;
+    border-radius: 12px;
+}
+
+nav button.active {
+    background: #E5EBE1;
+    color: var(--green);
+}
+
+.nav-icon {
+    display: block;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.dedication {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #75846D;
+    margin-top: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌿</div>
+    <h1>Alea's Kitchen</h1>
+    <div class="subtitle">
+        FRISCH. EINFACH. VEGETARISCH.
+    </div>
+</header>
+
+<main>
+
+    <section id="start" class="page active">
+        <div class="welcome">
+            <small>SCHÖN, DASS DU DA BIST!</small>
+            <h2>Was kochen wir heute?</h2>
+            <p>Entdecke leckere vegetarische Rezepte
+            und finde neue Lieblingsgerichte.</p>
+
+            <button class="primary-button"
+                    onclick="showPage('recipes')">
+                Rezepte entdecken
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Inspiration für dich</h2>
+            <p>Hier findest du bald eine Auswahl
+            deiner Lieblingsrezepte.</p>
+        </div>
+
+        <div class="dedication">
+            Mit Liebe für dich zusammengestellt. ♡
+        </div>
+    </section>
+
+    <section id="recipes" class="page">
+        <h2>Deine Rezepte</h2>
+        <div class="card">
+            <p>Hier entsteht deine vegetarische
+            Rezeptsammlung mit Suche und Filtern.</p>
+        </div>
+    </section>
+
+    <section id="favorites" class="page">
+        <h2>Deine Favoriten</h2>
+        <div class="card">
+            <p>Hier sammeln sich deine
+            Lieblingsrezepte.</p>
+        </div>
+    </section>
+
+    <section id="planner" class="page">
+        <h2>Dein Wochenplaner</h2>
+        <div class="card">
+            <p>Plane deine Mahlzeiten ganz flexibel.</p>
+        </div>
+    </section>
+
+    <section id="shopping" class="page">
+        <h2>Deine Einkaufsliste</h2>
+        <div class="card">
+            <p>Hier entsteht deine automatische
+            Einkaufsliste.</p>
+        </div>
+        <div class="card">
+            <h2>Vorratsschrank</h2>
+            <p>Was hast du bereits zu Hause?</p>
+        </div>
+    </section>
+
+</main>
+
+<nav aria-label="Hauptnavigation">
+    <button data-page="start" class="active"
+            onclick="showPage('start')">
+        <span class="nav-icon">⌂</span>
+        Start
+    </button>
+
+    <button data-page="recipes"
+            onclick="showPage('recipes')">
+        <span class="nav-icon">▤</span>
+        Rezepte
+    </button>
+
+    <button data-page="favorites"
+            onclick="showPage('favorites')">
+        <span class="nav-icon">♡</span>
+        Favoriten
+    </button>
+
+    <button data-page="planner"
+            onclick="showPage('planner')">
+        <span class="nav-icon">▦</span>
+        Planer
+    </button>
+
+    <button data-page="shopping"
+            onclick="showPage('shopping')">
+        <span class="nav-icon">🛒</span>
+        Einkauf
+    </button>
+</nav>
+
+<script>
+function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId).classList.add('active');
+
+    document.querySelectorAll('nav button').forEach(button => {
+        const active = button.dataset.page === pageId;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-current', active ? 'page' : 'false');
+    });
+
+    window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
