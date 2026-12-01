@@ -373,4 +373,138 @@
     },
     "source": "https://vm.tiktok.com/ZGd42Tvbg/"
 }
+
+,
+{
+    "id": "halloumi-tikka-masala",
+    "name": "Halloumi Tikka Masala mit Basmatireis",
+    "description": "Goldbraun gebratener Halloumi in einer cremigen Tomaten-Sahne-Soße mit aromatischen indischen Gewürzen, frischem Koriander und lockerem Basmatireis.",
+    "image": "",
+    "time": 30,
+    "cost": 3.00,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "tags": [
+        "Proteinreich"
+    ],
+    "ingredients": [
+        {
+            "name": "Halloumi mit mikrobiellem Lab",
+            "amount": 225,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Basmatireis",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Rapsöl",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 2,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frischer Ingwer",
+            "amount": 8,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Passierte Tomaten",
+            "amount": 200,
+            "unit": "ml",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sahne",
+            "amount": 75,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Kurkuma",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Garam Masala",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Koriander, gemahlen",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chilipulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Paprikapulver",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Kreuzkümmel",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Frischer Koriander",
+            "amount": 0.25,
+            "unit": "Bund",
+            "category": "Obst & Gemüse"
+        }
+    ],
+    "instructions": [
+        "Den Basmatireis gründlich waschen und nach Packungsanleitung garen.",
+        "Den Halloumi trocken tupfen und in mundgerechte Würfel schneiden. Die Zwiebel würfeln sowie Knoblauch und Ingwer fein hacken.",
+        "Einen Esslöffel Rapsöl in einer Pfanne erhitzen und den Halloumi von allen Seiten goldbraun anbraten. Anschließend aus der Pfanne nehmen und beiseitestellen.",
+        "Das restliche Rapsöl in derselben Pfanne erhitzen. Die Zwiebel glasig anschwitzen, anschließend Knoblauch und Ingwer hinzufügen und kurz mitbraten. Alternativ kann hierfür Ghee verwendet werden.",
+        "Kurkuma, Garam Masala, gemahlenen Koriander, Chilipulver, Paprikapulver und Kreuzkümmel hinzufügen und unter Rühren kurz anrösten.",
+        "Die passierten Tomaten unterrühren und die Soße bei niedriger bis mittlerer Hitze etwa 10 bis 15 Minuten köcheln lassen.",
+        "Die Sahne unterrühren und den gebratenen Halloumi zurück in die Pfanne geben. Alles weitere 3 bis 5 Minuten bei niedriger Hitze ziehen lassen.",
+        "Die Soße abschmecken und bei Bedarf vorsichtig salzen, da Halloumi bereits recht salzig ist.",
+        "Den Basmatireis auf zwei Tellern verteilen, das Halloumi Tikka Masala darauf anrichten und nach Wunsch mit frisch gehacktem Koriander garnieren."
+    ],
+    "nutrition": {
+        "calories": 850,
+        "protein": 31,
+        "carbs": 72,
+        "fat": 48
+    },
+    "source": "https://vm.tiktok.com/ZGd42EfLX/"
+}
 ]
