@@ -239,4 +239,138 @@
     },
     "source": "https://vm.tiktok.com/ZGd4YAe2X/"
 }
+
+,
+{
+    "id": "dan-dan-nudeln-mit-tofu",
+    "name": "Dan-Dan-Nudeln mit knusprigem Tofu",
+    "description": "Asiatische Ramen-Nudeln in einer cremigen Sesamsoße mit würzigem Tofu-Hack, Brokkoli, knackigen Erdnüssen und Chiliöl.",
+    "image": "",
+    "time": 30,
+    "cost": 3.50,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "tags": [
+        "Vegan",
+        "Proteinreich"
+    ],
+    "ingredients": [
+        {
+            "name": "Naturtofu",
+            "amount": 200,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Dunkle Sojasoße",
+            "amount": 2.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Reisessig",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zucker",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Frühlingszwiebeln",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 3,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frischer Ingwer",
+            "amount": 10,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rapsöl",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Tahini",
+            "amount": 5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Helle Sojasoße",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sesamöl",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Ramen-Nudeln ohne Ei",
+            "amount": 200,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Brokkoli",
+            "amount": 250,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Veganes Chiliöl",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Erdnüsse",
+            "amount": 20,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Den Tofu abtropfen lassen, trocken tupfen und mit den Händen in kleine Stücke zerbröseln.",
+        "Die Frühlingszwiebeln in Ringe schneiden und den weißen vom grünen Teil trennen. Knoblauch und Ingwer fein hacken. Den Brokkoli in kleine Röschen teilen und die Erdnüsse grob hacken.",
+        "Den zerbröselten Tofu mit dem weißen Teil der Frühlingszwiebeln, Knoblauch, Ingwer, dunkler Sojasoße, Reisessig und einem Teelöffel Zucker vermengen.",
+        "Das Rapsöl in einer Pfanne erhitzen und den marinierten Tofu unter gelegentlichem Wenden etwa 8 bis 10 Minuten knusprig braten. Anschließend beiseitestellen.",
+        "Die Ramen-Nudeln nach Packungsanleitung in leicht gesalzenem Wasser kochen. Den Brokkoli während der letzten 3 Minuten mitgaren. Vor dem Abgießen etwas Nudelwasser auffangen.",
+        "Für die cremige Soße Tahini, helle Sojasoße, Sesamöl und den restlichen Teelöffel Zucker verrühren. Nach und nach etwas warmes Nudelwasser hinzufügen, bis eine geschmeidige Soße entsteht.",
+        "Die abgegossenen Nudeln mit der Sesamsoße vermengen. Bei Bedarf weiteres Nudelwasser hinzufügen.",
+        "Die Nudeln auf zwei Schüsseln verteilen und mit dem knusprigen Tofu und Brokkoli anrichten. Mit gehackten Erdnüssen, den grünen Frühlingszwiebelringen und Chiliöl garnieren."
+    ],
+    "nutrition": {
+        "calories": 940,
+        "protein": 38,
+        "carbs": 88,
+        "fat": 48
+    },
+    "source": "https://vm.tiktok.com/ZGd42Tvbg/"
+}
 ]
