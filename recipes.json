@@ -609,4 +609,132 @@
     "source": "https://www.instagram.com/reel/Cg1_DUkDowK/"
 }
 
+,
+{
+    "id": "cremige-linsenpfanne-mit-burrata",
+    "name": "Cremige Linsenpfanne mit Aubergine und Burrata",
+    "description": "Mediterrane Linsen in einer cremigen Soße mit getrockneten Tomaten und Babyspinat, dazu goldbraun gebratene Aubergine, zartschmelzende Burrata und frisches Basilikum.",
+    "image": "",
+    "time": 25,
+    "cost": 3.80,
+    "portions": 2,
+    "cuisines": [
+        "Mediterran",
+        "Italienisch"
+    ],
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "tags": [],
+    "ingredients": [
+        {
+            "name": "Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 2,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Braune Linsen, vorgekocht",
+            "amount": 240,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Getrocknete Tomaten",
+            "amount": 60,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Tomatenmark",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Hartkäse mit mikrobiellem Lab",
+            "amount": 70,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Burrata mit mikrobiellem Lab",
+            "amount": 125,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Sahne",
+            "amount": 200,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Babyspinat",
+            "amount": 50,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 3,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Aubergine",
+            "amount": 200,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Italienische Kräuter",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Frisches Basilikum",
+            "amount": 0.25,
+            "unit": "Bund",
+            "category": "Obst & Gemüse"
+        }
+    ],
+    "instructions": [
+        "Die Zwiebel und den Knoblauch schälen und fein würfeln. Die getrockneten Tomaten in schmale Streifen schneiden und die Linsen abtropfen lassen.",
+        "Einen Esslöffel Olivenöl in einer großen Pfanne erhitzen. Zwiebel und Knoblauch darin glasig anschwitzen.",
+        "Linsen, getrocknete Tomaten, Tomatenmark, geriebenen Hartkäse, Sahne und Babyspinat hinzufügen.",
+        "Mit Salz, Pfeffer und italienischen Kräutern würzen. Alles bei mittlerer Hitze etwa 10 Minuten sanft köcheln lassen, bis eine cremige Konsistenz entsteht.",
+        "Währenddessen die Aubergine in dünne Scheiben schneiden. Das restliche Olivenöl in einer zweiten Pfanne erhitzen und die Auberginenscheiben von beiden Seiten goldbraun braten. Mit Salz und Pfeffer würzen.",
+        "Die Linsenpfanne abschmecken und auf zwei Teller verteilen. Die gebratenen Auberginenscheiben darauf anrichten.",
+        "Die Burrata vorsichtig auseinanderzupfen und auf beide Portionen verteilen. Mit frischem Basilikum garnieren und warm servieren."
+    ],
+    "nutrition": {
+        "calories": 1030,
+        "protein": 39,
+        "carbs": 43,
+        "fat": 77
+    },
+    "source": "https://www.instagram.com/reel/DG0_6_nMkdu/"
+}
+
 ]
