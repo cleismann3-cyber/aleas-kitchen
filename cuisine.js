@@ -262,3 +262,16 @@ renderRecipeDetail = function() {
         );
     }
 };
+// Persönliche Rezepte und Rezepteditor integrieren.
+
+const cuisineFilteredRender = renderRecipes;
+
+renderRecipes = function() {
+    if (baseRecipes === null) {
+        baseRecipes = [...recipes];
+        mergePersonalRecipes();
+    }
+
+    cuisineFilteredRender();
+    renderEditorControls();
+};
