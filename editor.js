@@ -551,7 +551,17 @@ function openRecipeEditor(recipe = null) {
                     )}
                 </div>
             </div>
+<div class="editor-section">
+    <h3>Länderküche</h3>
 
+    <div class="editor-checkboxes">
+        ${editorCheckboxes(
+            cuisineOptions,
+            recipe?.cuisines || [],
+            "editor-cuisine"
+        )}
+    </div>
+</div>
             <div class="editor-section">
                 <h3>Eigenschaften</h3>
 
@@ -895,7 +905,11 @@ function openRecipeEditor(recipe = null) {
                 ),
 
                 categories: selectedCategories,
-
+cuisines: Array.from(
+    dialog.querySelectorAll(
+        'input[name="editor-cuisine"]:checked'
+    )
+).map(input => input.value),
                 tags: selectedTags,
 
                 ingredients,
