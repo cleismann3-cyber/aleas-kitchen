@@ -736,5 +736,171 @@
     },
     "source": "https://www.instagram.com/reel/DG0_6_nMkdu/"
 }
-
+,
+{
+    "id": "vegetarischer-adana-kebab-wrap",
+    "name": "Vegetarischer Adana-Kebab-Wrap",
+    "description": "Würziger vegetarischer Adana-Kebab mit frischem türkischem Ezme, cremigem Knoblauchjoghurt und Tomatenbutter im knusprig gerösteten Wrap.",
+    "image": "",
+    "time": 40,
+    "cost": 3.50,
+    "portions": 3,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Orientalisch"
+    ],
+    "tags": [
+        "Ofengerichte"
+    ],
+    "ingredients": [
+        {
+            "name": "Vegetarisches Hack",
+            "amount": 400,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Wraps",
+            "amount": 3,
+            "unit": "Stück",
+            "category": "Backwaren"
+        },
+        {
+            "name": "Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Spitzpaprika",
+            "amount": 1.25,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frische Petersilie",
+            "amount": 1,
+            "unit": "Bund",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Eier",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Tomaten",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 1.5,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frische Minze",
+            "amount": 5,
+            "unit": "Blätter",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Naturjoghurt, stichfest",
+            "amount": 125,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Butter",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 2.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Tomatenmark",
+            "amount": 1.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Paprikamark",
+            "amount": 0.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Granatapfelsirup",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sumak",
+            "amount": 0.5,
+            "unit": "EL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salz",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chiliflocken",
+            "amount": 1.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Paprikapulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Zwiebelpulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Den Backofen auf 180 °C vorheizen. Die Hälfte der Zwiebel, eine halbe Spitzpaprika und einen halben Bund Petersilie sehr fein hacken.",
+        "Das vegetarische Hack mit dem gehackten Gemüse, der Petersilie, dem Ei, 1,5 TL Salz, 1 TL Chiliflocken, Paprikapulver, Zwiebelpulver und schwarzem Pfeffer gründlich vermengen.",
+        "Aus der Masse längliche Kebabs formen und auf ein mit Backpapier ausgelegtes Backblech legen. Etwa 20 Minuten backen und nach 10 Minuten wenden.",
+        "Für das Ezme die Tomate, die restliche Spitzpaprika, die übrige Zwiebel, eine Knoblauchzehe, die Minze und die restliche Petersilie fein hacken. Etwas Petersilie zum Garnieren zurückbehalten.",
+        "Das gehackte Gemüse mit Olivenöl, 1 EL Tomatenmark, Paprikamark, Granatapfelsirup und Sumak vermischen. Mit Salz und Chiliflocken abschmecken und überschüssige Flüssigkeit abgießen.",
+        "Für den Knoblauchjoghurt den Joghurt mit einer halben geriebenen Knoblauchzehe verrühren und leicht salzen.",
+        "Die Butter in einem kleinen Topf schmelzen und mit einem halben EL Tomatenmark vermischen.",
+        "Die Wraps mit Knoblauchjoghurt bestreichen und mit den gebackenen Kebabs, Ezme und der zurückbehaltenen Petersilie belegen. Fest einrollen.",
+        "Die Wraps außen mit der Tomatenbutter bestreichen und in einer Pfanne von allen Seiten goldbraun rösten.",
+        "Tipp für eine vegane Variante: Veganes Hack, pflanzlichen Joghurt und vegane Butter verwenden. Das Ei durch 1 EL Speisestärke und 1 EL Wasser ersetzen."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 32,
+        "carbs": 49,
+        "fat": 34
+    },
+    "source": "https://www.instagram.com/reel/DbqknRRNk-3/"
+}
 ]
