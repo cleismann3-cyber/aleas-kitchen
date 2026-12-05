@@ -13,7 +13,7 @@ const categories = [
 ];
 
 const tags = [
-    "Vegan", "Proteinreich", "Kalorienarm",
+    "Vegan", "Proteinreich",
     "Meal Prep", "One Pot", "Wenige Zutaten",
     "Airfryer", "Ofengerichte", "Saisonal"
 ];
@@ -252,9 +252,16 @@ style.textContent = `
 
 .nutrition-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
     margin-top: 15px;
+}
+
+.nutrition-grid .nutrition-value {
+    padding: 10px 4px;
+    font-size: 11px;
+    text-align: center;
+    overflow-wrap: anywhere;
 }
 
 .nutrition-value {
@@ -483,7 +490,7 @@ function recipeCard(recipe) {
                         ${escapeHTML(recipe.description)}
                     </p>
 
-                    ${(recipe.tags || []).map(tag => `
+                    ${(recipe.tags || []).filter(tag => tag !== "Kalorienarm").map(tag => `
                         <span class="recipe-tag">
                             ${escapeHTML(tag)}
                         </span>
@@ -703,7 +710,7 @@ function renderRecipeDetail() {
 
         <p>${escapeHTML(recipe.description)}</p>
 
-        ${recipe.tags.map(tag => `
+        ${recipe.tags.filter(tag => tag !== "Kalorienarm").map(tag => `
             <span class="recipe-tag">
                 ${escapeHTML(tag)}
             </span>
@@ -745,10 +752,6 @@ function renderRecipeDetail() {
                 </p>
 
                 <div class="nutrition-grid">
-                    <div class="nutrition-value">
-                        Kalorien
-                        <strong>${nutrition.calories} kcal</strong>
-                    </div>
                     <div class="nutrition-value">
                         Eiweiß
                         <strong>${nutrition.protein} g</strong>
