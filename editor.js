@@ -612,14 +612,14 @@ function openRecipeEditor(recipe = null) {
 
                 <div class="editor-number-grid">
                     <div>
-                        <label>Kalorien (kcal)</label>
+    <label>Kalorien (kcal)</label>
 
-                        <input id="editor-calories"
-                            type="number"
-                            min="0"
-                            step="any"
-                            value="${nutrition.calories ?? ""}">
-                    </div>
+    <input id="editor-calories"
+        type="number"
+        min="0"
+        step="any"
+        value="${nutrition.calories ?? ""}">
+</div>
 
                     <div>
                         <label>Protein (g)</label>
@@ -917,9 +917,7 @@ cuisines: Array.from(
                 instructions,
 
                 nutrition: {
-                    calories: optionalNumber(
-                        "editor-calories"
-                    ),
+                    calories: recipe?.nutrition?.calories ?? null,
 
                     protein: optionalNumber(
                         "editor-protein"
@@ -1238,12 +1236,10 @@ renderRecipeDetail = function () {
         });
 
     const nutritionValues = [
-        ["Kalorien", recipe.nutrition?.calories],
-        ["Protein", recipe.nutrition?.protein],
-        ["Kohlenhydrate", recipe.nutrition?.carbs],
-        ["Fett", recipe.nutrition?.fat]
-    ];
-
+    ["Protein", recipe.nutrition?.protein],
+    ["Kohlenhydrate", recipe.nutrition?.carbs],
+    ["Fett", recipe.nutrition?.fat]
+];
     const hasMissingNutrition =
         nutritionValues.some(([, value]) =>
             value === null || value === undefined
@@ -1261,9 +1257,7 @@ renderRecipeDetail = function () {
                         <strong>
                             ${value == null
                                 ? "–"
-                                : formatAmount(value) +
-                                    (index === 0
-                                        ? " kcal" : " g")}
+                                : formatAmount(value) + " g"}
                         </strong>
                         <div>${label}</div>
                     </div>
