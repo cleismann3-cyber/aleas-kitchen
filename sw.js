@@ -1,5 +1,5 @@
 
-const CACHE_VERSION = "aleas-kitchen-v1";
+const CACHE_VERSION = "aleas-kitchen-v2";
 
 const APP_FILES = [
     "./",
@@ -12,6 +12,7 @@ const APP_FILES = [
     "./export.js",
     "./editor.js",
     "./backup.js",
+    "./cuisine.js",
     "./manifest.json"
 ];
 
