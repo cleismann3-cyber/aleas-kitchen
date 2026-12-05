@@ -513,4 +513,100 @@
     },
     "source": "https://vm.tiktok.com/ZGd42EfLX/"
 }
+  
+,
+{
+    "id": "zucchini-carbonara",
+    "name": "Cremige Zucchini-Carbonara",
+    "description": "Rigatoni mit goldbraun gebratener Zucchini in einer cremigen Ei-Sahne-Soße mit würzigem Hartkäse, Thymian und schwarzem Pfeffer.",
+    "image": "",
+    "time": 25,
+    "cost": 2.20,
+    "portions": 2,
+    "cuisines": [
+        "Mediterran",
+        "Italienisch"
+    ],
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "tags": [
+        "Wenige Zutaten",
+        "Saisonal"
+    ],
+    "ingredients": [
+        {
+            "name": "Rigatoni",
+            "amount": 200,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zucchini",
+            "amount": 350,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Hartkäse mit mikrobiellem Lab",
+            "amount": 50,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Eier",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Sahne",
+            "amount": 150,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Thymian, getrocknet",
+            "amount": 2.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Die Rigatoni in gesalzenem Wasser nach Packungsanleitung bissfest kochen.",
+        "Die Eier trennen. Den Hartkäse fein reiben und mit den beiden Eigelben und der Sahne verrühren. Mit Thymian, Salz und reichlich schwarzem Pfeffer abschmecken.",
+        "Die Zucchini längs halbieren und in dünne Scheiben schneiden.",
+        "Olivenöl in einer großen Pfanne erhitzen und die Zucchini zunächst kräftig anbraten. Anschließend bei mittlerer Hitze bis zur gewünschten Bissfestigkeit weiterbraten und würzen.",
+        "Etwa 150 ml Nudelwasser auffangen. Die Rigatoni abgießen und zur Zucchini in die Pfanne geben.",
+        "Die Hitze stark reduzieren. Die Ei-Sahne-Mischung und nach Bedarf etwas Nudelwasser unter ständigem Rühren hinzugeben. Die Soße sanft erhitzen, bis sie cremig bindet und ausreichend durcherhitzt ist, ohne sie sprudelnd kochen zu lassen.",
+        "Die Pasta auf zwei Teller verteilen und nach Geschmack mit frisch gemahlenem Pfeffer servieren."
+    ],
+    "nutrition": {
+        "calories": 800,
+        "protein": 24,
+        "carbs": 78,
+        "fat": 43
+    },
+    "source": "https://www.instagram.com/reel/Cg1_DUkDowK/"
+}
+
 ]
