@@ -1348,4 +1348,122 @@
         "fat": 28
     },
     "source": "https://www.instagram.com/reel/DdPCnbESjCn/"
+},
+{
+    "id": "cremige-one-pot-thai-udon",
+    "name": "Cremige One-Pot Thai-Udon",
+    "description": "Dicke Udon-Nudeln mit knackigem Brokkoli, feinen Karottenstreifen und Edamame in einer cremigen, leicht scharfen Erdnuss-Kokos-Currysoße.",
+    "image": "images/cremige-one-pot-thai-udon.webp",
+    "time": 15,
+    "cost": 2.70,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Asiatisch"
+    ],
+    "tags": [
+        "Vegan",
+        "One Pot"
+    ],
+    "ingredients": [
+        {
+            "name": "Udon-Nudeln, vorgekocht",
+            "amount": 200,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Brokkoli",
+            "amount": 150,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Karotten",
+            "amount": 100,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Edamame, geschält",
+            "amount": 100,
+            "unit": "g",
+            "category": "Tiefkühlprodukte"
+        },
+        {
+            "name": "Rote Currypaste, vegan",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Erdnussmus",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sojasoße",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Ahornsirup",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Limette",
+            "amount": 0.5,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Kokosmilch",
+            "amount": 250,
+            "unit": "ml",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Wasser",
+            "amount": 100,
+            "unit": "ml",
+            "category": "Sonstiges"
+        },
+        {
+            "name": "Frühlingszwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Sesam",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        }
+    ],
+    "instructions": [
+        "Den Brokkoli waschen und in kleine Röschen teilen. Die Karotte schälen und mit einem Sparschäler in breite, dünne Streifen schneiden.",
+        "Die vorgekochten Udon-Nudeln zusammen mit Brokkoli, Karottenstreifen und tiefgekühlten Edamame in eine große, tiefe Pfanne geben.",
+        "Rote Currypaste, Erdnussmus, Sojasoße, Ahornsirup, Limettensaft, Kokosmilch und Wasser hinzufügen und alles gründlich vermengen.",
+        "Den Pfanneninhalt aufkochen und anschließend bei mittlerer Hitze etwa 10 Minuten köcheln lassen. Regelmäßig umrühren, damit sich die Nudeln voneinander lösen und die Soße schön cremig wird.",
+        "Sobald das Gemüse gar und noch leicht bissfest ist und die Edamame vollständig durchgegart sind, die Pfanne vom Herd nehmen.",
+        "Die Frühlingszwiebel in feine Ringe schneiden und zusammen mit dem Sesam über die fertigen Nudeln streuen.",
+        "Die cremigen Udon auf Schüsseln verteilen und warm servieren.",
+        "Tipp: Für zusätzlichen Crunch mit gehackten Erdnüssen bestreuen.",
+        "Bei der roten Currypaste darauf achten, dass sie keine Garnelenpaste oder Fischsoße enthält. Auch die Udon-Nudeln sollten vegan sein."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 19,
+        "carbs": 52,
+        "fat": 37
+    },
+    "source": "https://www.instagram.com/reel/Db6SGTBMkCs/"
 }]
