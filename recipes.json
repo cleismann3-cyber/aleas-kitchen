@@ -1008,4 +1008,112 @@
         "fat": 31
     },
     "source": ""
+},
+{
+    "id": "ueberbackene-huettenkaese-kartoffeln",
+    "name": "Überbackene Hüttenkäse-Kartoffeln",
+    "description": "Gefüllte Kartoffelhälften mit cremigem Hüttenkäse, Zucchini, Babyspinat und einer goldbraun überbackenen Mozzarellakruste.",
+    "image": "images/ueberbackene-huettenkaese-kartoffeln.webp",
+    "time": 60,
+    "cost": 2.80,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "International"
+    ],
+    "tags": [
+        "Proteinreich",
+        "Ofengerichte",
+        "Meal Prep"
+    ],
+    "ingredients": [
+        {
+            "name": "Kartoffeln",
+            "amount": 800,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Hüttenkäse",
+            "amount": 200,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Zucchini",
+            "amount": 150,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Babyspinat",
+            "amount": 50,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Gouda mit mikrobiellem Lab",
+            "amount": 50,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Mozzarella mit mikrobiellem Lab",
+            "amount": 125,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Butter",
+            "amount": 10,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Milch",
+            "amount": 30,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Drei bis vier große Kartoffeln gründlich waschen und in Salzwasser je nach Größe etwa 25–30 Minuten weich kochen.",
+        "Währenddessen die Zwiebel und die Zucchini in kleine Würfel schneiden. Den Babyspinat waschen, mit kochendem Wasser übergießen, abtropfen lassen und gut ausdrücken.",
+        "Den Hüttenkäse mit Zwiebel, Zucchini, Babyspinat und geriebenem Gouda vermengen. Mit Salz und Pfeffer würzen.",
+        "Den Backofen auf 180 °C Ober- und Unterhitze vorheizen.",
+        "Die gekochten Kartoffeln kurz ausdampfen lassen und längs halbieren. Das Innere mit einem Löffel vorsichtig herauslösen, sodass ein stabiler Rand stehen bleibt.",
+        "Die herausgelöste Kartoffelmasse mit Butter und Milch grob zerstampfen und anschließend unter die Hüttenkäse-Gemüse-Mischung rühren.",
+        "Die ausgehöhlten Kartoffelhälften großzügig mit der Mischung füllen und nebeneinander in eine Auflaufform setzen.",
+        "Den Mozzarella abtropfen lassen, klein zupfen und gleichmäßig auf den gefüllten Kartoffeln verteilen.",
+        "Die Kartoffeln im vorgeheizten Backofen etwa 20–25 Minuten überbacken, bis der Käse geschmolzen und goldbraun ist.",
+        "Die gefüllten Kartoffeln warm servieren. Dazu passt besonders gut ein frischer grüner Salat mit Cherrytomaten."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 35,
+        "carbs": 68,
+        "fat": 26
+    },
+    "source": "https://www.instagram.com/reel/DT7Nl-0jCcX/"
 }]
