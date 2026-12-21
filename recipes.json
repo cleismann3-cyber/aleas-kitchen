@@ -1466,4 +1466,114 @@
         "fat": 37
     },
     "source": "https://www.instagram.com/reel/Db6SGTBMkCs/"
+},
+{
+    "id": "auberginenroellchen-mit-pistazien-feta-creme",
+    "name": "Auberginenröllchen mit Pistazien-Feta-Creme",
+    "description": "Goldbraun gebackene Auberginenröllchen mit cremiger Pistazien-Feta-Füllung, süßen Datteln und würzigem Rucola, verfeinert mit Granatapfelsirup.",
+    "image": "images/auberginenroellchen-mit-pistazien-feta-creme.webp",
+    "time": 40,
+    "cost": 3.80,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen",
+        "Snacks"
+    ],
+    "cuisines": [
+        "Mediterran",
+        "Orientalisch"
+    ],
+    "tags": [
+        "Proteinreich",
+        "Ofengerichte"
+    ],
+    "ingredients": [
+        {
+            "name": "Aubergine",
+            "amount": 400,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 3,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Paprikapulver, edelsüß",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Feta mit mikrobiellem Lab",
+            "amount": 200,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Pistazien, geröstet und gesalzen, geschält",
+            "amount": 70,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zitrone",
+            "amount": 0.5,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Datteln, entsteint",
+            "amount": 10,
+            "unit": "Stück",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Rucola",
+            "amount": 30,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Granatapfelsirup",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        }
+    ],
+    "instructions": [
+        "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+        "Die Aubergine waschen und der Länge nach in dünne Scheiben schneiden. Mit Salz bestreuen und etwa 15 Minuten ziehen lassen. Anschließend mit Küchenpapier trocken tupfen.",
+        "Zwei Drittel des Olivenöls mit dem Paprikapulver vermischen und die Auberginenscheiben von beiden Seiten damit bestreichen.",
+        "Die Auberginenscheiben auf einem mit Backpapier ausgelegten Backblech verteilen und etwa 15 Minuten backen, bis sie weich und goldbraun sind.",
+        "Für die Creme den Feta mit den Pistazien, etwas Zitronensaft, fein abgeriebener Schale einer unbehandelten Zitrone, schwarzem Pfeffer und dem restlichen Olivenöl in einem Mixer cremig pürieren.",
+        "Die Datteln fein hacken. Den Rucola waschen und trocken schütteln.",
+        "Die gebackenen Auberginenscheiben kurz abkühlen lassen und mit der Pistazien-Feta-Creme bestreichen.",
+        "Mit Rucola und gehackten Datteln belegen und vorsichtig aufrollen.",
+        "Die Auberginenröllchen auf einem Teller anrichten und mit Granatapfelsirup beträufeln.",
+        "Tipp: Für eine besonders schöne Präsentation einige Pistazien vor dem Mixen beiseitelegen, grob hacken und über die fertigen Röllchen streuen.",
+        "Die Röllchen eignen sich sowohl als Hauptgericht für zwei Personen als auch als Vorspeise für drei Personen."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 26,
+        "carbs": 47,
+        "fat": 56
+    },
+    "source": "https://www.instagram.com/reel/Da0AqPlMb_W/"
 }]
