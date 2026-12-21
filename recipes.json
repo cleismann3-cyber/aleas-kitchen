@@ -903,4 +903,109 @@
     },
     "source": "https://www.instagram.com/reel/DbqknRRNk-3/"
 }
-]
+,
+{
+    "id": "fruehstueckstortilla-mit-ei-und-feta",
+    "name": "Frühstückstortilla mit Ei und Feta",
+    "description": "Knusprig gebratene Vollkorntortilla mit einer saftigen Eierschicht, geschmolzenem Gouda, Feta, frischem Babyspinat und Paprika.",
+    "image": "images/fruehstueckstortilla-mit-ei-und-feta.webp",
+    "time": 15,
+    "cost": 2.20,
+    "portions": 1,
+    "categories": [
+        "Frühstück"
+    ],
+    "cuisines": [
+        "International"
+    ],
+    "tags": [
+        "Proteinreich",
+        "One Pot"
+    ],
+    "ingredients": [
+        {
+            "name": "Vollkorntortilla",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Backwaren"
+        },
+        {
+            "name": "Eier",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Milch",
+            "amount": 30,
+            "unit": "ml",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Gouda mit mikrobiellem Lab",
+            "amount": 30,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Feta mit mikrobiellem Lab",
+            "amount": 30,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Babyspinat",
+            "amount": 30,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Paprika",
+            "amount": 50,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Butter",
+            "amount": 5,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Salz",
+            "amount": 1,
+            "unit": "Prise",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 1,
+            "unit": "Prise",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chiliflocken",
+            "amount": 1,
+            "unit": "Prise",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Den Babyspinat waschen, die Paprika in kleine Würfel schneiden, den Gouda reiben und den Feta zerbröseln.",
+        "Die Eier mit der Milch verquirlen und mit Salz, Pfeffer und nach Belieben Chiliflocken würzen.",
+        "Die Butter in einer beschichteten Pfanne bei mittlerer Hitze schmelzen. Den geriebenen Gouda gleichmäßig in der Pfanne verteilen und die Eimischung darübergeben.",
+        "Die Eimischung 1–2 Minuten stocken lassen. Anschließend die Vollkorntortilla auf das Ei legen und leicht andrücken.",
+        "Nach weiteren 1–2 Minuten die Tortilla samt Eierschicht vorsichtig wenden.",
+        "Eine Hälfte der Eierschicht mit Paprika, Babyspinat und zerbröseltem Feta belegen.",
+        "Die Tortilla zusammenklappen und bei mittlerer Hitze weiterbraten, bis sie außen goldbraun und das Ei vollständig gestockt ist.",
+        "Die fertige Frühstückstortilla halbieren und warm servieren.",
+        "Tipp: Die Gemüsefüllung lässt sich wunderbar variieren. Statt Paprika und Spinat eignen sich auch Mais, Avocado, Tomaten oder Bohnen."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 30,
+        "carbs": 35,
+        "fat": 31
+    },
+    "source": ""
+}]
