@@ -4,7 +4,7 @@
     "id": "tomaten-spinat-pasta",
     "name": "Cremige Tomaten-Spinat-Pasta",
     "description": "Eine schnelle, cremige Pasta mit frischen Tomaten und Babyspinat.",
-    "image": "",
+   "image": "images/tomaten-spinat-pasta.webp",
     "time": 20,
     "cost": 1.80,
     "portions": 2,
