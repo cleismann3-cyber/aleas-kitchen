@@ -34,77 +34,7 @@
     },
     "source": ""
   },
-  {
-    "id": "kichererbsen-kokos-curry",
-    "name": "Kichererbsen-Kokos-Curry",
-    "description": "Ein aromatisches, veganes Curry mit cremiger Kokosmilch und Reis.",
-   "image": "images/kichererbsen-kokos-curry.webp",
-    "time": 25,
-    "cost": 2.10,
-    "portions": 2,
-    "cuisines": ["Asiatisch", "Indisch"],
-    "categories": ["Mittagessen", "Abendessen"],
-    "tags": ["Vegan", "Meal Prep"],
-    "ingredients": [
-      {"name": "Kichererbsen", "amount": 240, "unit": "g", "category": "Vorratsprodukte"},
-      {"name": "Kokosmilch", "amount": 200, "unit": "ml", "category": "Vorratsprodukte"},
-      {"name": "Reis", "amount": 150, "unit": "g", "category": "Vorratsprodukte"},
-      {"name": "Knoblauch", "amount": 2, "unit": "Zehen", "category": "Obst & Gemüse"},
-      {"name": "Zwiebeln", "amount": 1, "unit": "Stück", "category": "Obst & Gemüse"},
-      {"name": "Currypulver", "amount": 2, "unit": "TL", "category": "Gewürze"},
-      {"name": "Olivenöl", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"}
-    ],
-    "instructions": [
-      "Reis nach Packungsanleitung kochen.",
-      "Zwiebel und Knoblauch klein schneiden.",
-      "Beides in Olivenöl anbraten und Currypulver hinzufügen.",
-      "Abgetropfte Kichererbsen und Kokosmilch hinzugeben.",
-      "Etwa 15 Minuten köcheln lassen und mit Reis servieren."
-    ],
-    "nutrition": {
-      "calories": 690,
-      "protein": 17,
-      "carbs": 90,
-      "fat": 29
-    },
-    "source": ""
-  },
-  {
-    "id": "beeren-overnight-oats",
-    "name": "Beeren Overnight Oats",
-    "description": "Ein fruchtiges Frühstück, das sich wunderbar am Vorabend vorbereiten lässt.",
-    "image": "images/beeren-overnight-oats.webp",
-    "time": 10,
-    "cost": 1.50,
-    "portions": 2,
-    "cuisines": ["International"],
-    "categories": ["Frühstück"],
-    "tags": ["Meal Prep", "Proteinreich", "Wenige Zutaten"],
-    "ingredients": [
-      {"name": "Haferflocken", "amount": 100, "unit": "g", "category": "Vorratsprodukte"},
-      {"name": "Hafermilch", "amount": 200, "unit": "ml", "category": "Vorratsprodukte"},
-      {"name": "Skyr", "amount": 200, "unit": "g", "category": "Kühlregal"},
-      {"name": "Beeren", "amount": 150, "unit": "g", "category": "Obst & Gemüse"},
-      {"name": "Ahornsirup", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"},
-      {"name": "Chiasamen", "amount": 1, "unit": "EL", "category": "Vorratsprodukte"}
-    ],
-    "instructions": [
-      "Haferflocken, Hafermilch, Skyr und Chiasamen vermischen.",
-      "Mit Ahornsirup süßen.",
-      "Auf zwei verschließbare Gläser verteilen.",
-      "Über Nacht im Kühlschrank ziehen lassen.",
-      "Am nächsten Morgen mit Beeren garnieren."
-    ],
-    "nutrition": {
-      "calories": 395,
-      "protein": 20,
-      "carbs": 54,
-      "fat": 10
-    },
-    "source": ""
-  }
-
-,
+ 
 {
     "id": "butter-kichererbsen-curry",
     "name": "Indisches Butter-Kichererbsen-Curry mit Basmatireis",
