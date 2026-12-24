@@ -2436,4 +2436,152 @@
         "fat": 36
     },
     "source": "https://www.instagram.com/reel/DP558P-DJyN/"
+},
+{
+    "id": "veggie-lo-mein-mit-tofu",
+    "name": "Veggie Lo Mein mit Tofu",
+    "description": "Chinesische gebratene Nudeln mit Tofu, knackigem Brokkoli, Karotten und roter Paprika in einer würzigen, leicht süßlichen Sojasoße, verfeinert mit Sesamöl und Frühlingszwiebeln.",
+    "image": "images/veggie-lo-mein-mit-tofu.webp",
+    "time": 20,
+    "cost": 1.90,
+    "portions": 3,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Asiatisch"
+    ],
+    "tags": [
+        "Vegan",
+        "Meal Prep"
+    ],
+    "ingredients": [
+        {
+            "name": "Mie-Nudeln ohne Ei",
+            "amount": 250,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Naturtofu",
+            "amount": 200,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 4,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Karotten",
+            "amount": 150,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Brokkoli",
+            "amount": 100,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Paprika",
+            "amount": 100,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frühlingszwiebeln",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rapsöl",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sojasoße",
+            "amount": 5.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Weißweinessig",
+            "amount": 1.5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zucker",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sesamöl",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Maisstärke",
+            "amount": 4,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Wasser",
+            "amount": 60,
+            "unit": "ml",
+            "category": "Sonstiges"
+        },
+        {
+            "name": "Sesam",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        }
+    ],
+    "instructions": [
+        "Die Zwiebel und den Knoblauch schälen und fein hacken.",
+        "Den Tofu trocken tupfen und in kleine, mundgerechte Würfel schneiden.",
+        "Die Karotten schälen und in dünne Streifen schneiden. Den Brokkoli in kleine Röschen teilen und die Paprika in Streifen schneiden.",
+        "Die Frühlingszwiebeln waschen und in feine Ringe schneiden.",
+        "Die Mie-Nudeln nach Packungsanleitung garen, abgießen und beiseitestellen.",
+        "Das Rapsöl in einer großen Pfanne oder einem Wok erhitzen. Zwiebeln und Knoblauch etwa 2 bis 3 Minuten anbraten.",
+        "Die Tofuwürfel hinzufügen und weitere 2 bis 3 Minuten unter gelegentlichem Wenden anbraten.",
+        "Karotten, Brokkoli und Paprika hinzufügen und bei hoher Hitze einige Minuten braten, bis das Gemüse gar, aber noch bissfest ist.",
+        "Für die Soße die Sojasoße, den Weißweinessig, Zucker, Sesamöl, schwarzen Pfeffer, Maisstärke und kaltes Wasser in einer kleinen Schüssel gründlich verrühren.",
+        "Die gekochten Nudeln und den Großteil der Frühlingszwiebeln zum Gemüse in die Pfanne geben.",
+        "Die Soße nochmals umrühren, darübergeben und alles gründlich vermengen.",
+        "Weitere 4 bis 5 Minuten unter regelmäßigem Rühren braten, bis die Soße eingedickt ist und die Nudeln gleichmäßig umhüllt.",
+        "Die fertigen Lo Mein auf Tellern anrichten und mit den restlichen Frühlingszwiebeln und Sesam garnieren.",
+        "Tipp: Das Gemüse lässt sich beliebig austauschen. Auch Zuckerschoten, Champignons oder Pak Choi passen hervorragend zu diesem Gericht.",
+        "Für Meal Prep die Nudeln nach der Zubereitung zügig abkühlen lassen und im Kühlschrank aufbewahren. Beim erneuten Erwärmen gegebenenfalls etwas Wasser hinzufügen."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 23,
+        "carbs": 77,
+        "fat": 16
+    },
+    "source": "https://www.instagram.com/reel/Ck6hLN_KZjv/"
 }]
