@@ -2028,4 +2028,160 @@
         "fat": 65
     },
     "source": "https://www.instagram.com/reel/DSLA38viIcm/"
+},
+{
+    "id": "pita-mit-aubergine-whipped-feta-und-chilioel",
+    "name": "Pita mit Aubergine, Whipped Feta und Chiliöl",
+    "description": "Selbstgemachtes, fluffiges Pfannenbrot mit würzig gebratener Aubergine, luftig-cremiger Fetacreme, erfrischender Gurkensoße und knusprigem Chiliöl.",
+    "image": "images/pita-mit-aubergine-whipped-feta-und-chilioel.webp",
+    "time": 75,
+    "cost": 2.90,
+    "portions": 3,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Mediterran",
+        "Orientalisch"
+    ],
+    "tags": [
+        "Proteinreich"
+    ],
+    "ingredients": [
+        {
+            "name": "Weizenmehl",
+            "amount": 500,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Trockenhefe",
+            "amount": 7,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Agavendicksaft",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Wasser",
+            "amount": 300,
+            "unit": "ml",
+            "category": "Sonstiges"
+        },
+        {
+            "name": "Salz",
+            "amount": 14,
+            "unit": "g",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 5,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Aubergine",
+            "amount": 500,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 3,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Paprikapulver, edelsüß",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Kreuzkümmel, gemahlen",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Feta mit mikrobiellem Lab",
+            "amount": 200,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Griechischer Joghurt",
+            "amount": 250,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Zitrone",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salatgurke",
+            "amount": 150,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frische Minze",
+            "amount": 5,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knuspriges Chiliöl, vegan",
+            "amount": 3,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Frischer Koriander",
+            "amount": 10,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        }
+    ],
+    "instructions": [
+        "Für die Pitas die Trockenhefe mit dem lauwarmen Wasser und dem Agavendicksaft verrühren.",
+        "Das Weizenmehl mit etwa 70 Prozent des Salzes und einem Fünftel des Olivenöls vermischen. Die Hefemischung hinzufügen und alles zu einem geschmeidigen, leicht klebrigen Teig verkneten.",
+        "Den Teig in einer abgedeckten Schüssel bei Raumtemperatur mindestens 30 Minuten gehen lassen, bis sich sein Volumen ungefähr verdoppelt hat.",
+        "Währenddessen die Auberginen waschen und in mundgerechte Stücke schneiden. Den Knoblauch schälen und fein hacken.",
+        "Zwei Fünftel des Olivenöls in einer Pfanne erhitzen und die Auberginenstücke etwa 12 bis 15 Minuten goldbraun und weich braten.",
+        "Zwei Drittel des Knoblauchs, Paprikapulver, Kreuzkümmel und etwas vom restlichen Salz hinzufügen und kurz mitbraten.",
+        "Für den Whipped Feta den Feta mit 40 Prozent des griechischen Joghurts, der Hälfte des Zitronensafts, einem Fünftel des Olivenöls und schwarzem Pfeffer in einem Mixer zu einer luftigen Creme pürieren.",
+        "Für die Gurkensoße die Salatgurke grob raspeln und überschüssige Flüssigkeit ausdrücken. Die Minze fein hacken.",
+        "Die Gurke mit dem restlichen Joghurt, dem übrigen Knoblauch, der Minze, dem restlichen Zitronensaft und dem übrigen Salz verrühren.",
+        "Die Arbeitsfläche mit dem restlichen Olivenöl bestreichen und den aufgegangenen Teig bei drei Portionen in sechs gleich große Stücke teilen.",
+        "Jedes Teigstück zu einem runden, flachen Fladen formen.",
+        "Eine Pfanne bei mittelhoher bis hoher Hitze erhitzen und die Fladen nacheinander etwa 2 bis 3 Minuten pro Seite ausbacken, bis sie sich aufblähen und goldbraune Stellen bekommen.",
+        "Die fertigen Pitas mit einem sauberen Küchentuch abdecken, damit sie warm und weich bleiben.",
+        "Die warmen Pitas mit einer großzügigen Portion Whipped Feta bestreichen und mit den gebratenen Auberginen sowie der Gurkensoße belegen.",
+        "Mit knusprigem Chiliöl beträufeln und mit frisch gehacktem Koriander garnieren. Die Pitas zusammenklappen und warm servieren.",
+        "Tipp: Mit fertig gekauften Pita-Broten lässt sich die Zubereitungszeit auf etwa 25 Minuten verkürzen.",
+        "Wer es weniger scharf mag, verwendet entsprechend weniger Chiliöl."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 35,
+        "carbs": 133,
+        "fat": 42
+    },
+    "source": "https://www.instagram.com/reel/CvpVZ53qn48/"
 }]
