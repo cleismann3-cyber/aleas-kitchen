@@ -1654,4 +1654,107 @@
         "fat": 43
     },
     "source": "https://www.instagram.com/p/DOTMqOCCAtI/"
+},
+{
+    "id": "pesto-panini-mit-grillgemuese",
+    "name": "Pesto-Panini mit Grillgemüse und Mozzarella",
+    "description": "Knusprig gegrilltes Ciabatta mit aromatischem Basilikumpesto, gegrillter Aubergine und Zucchini, getrockneten Tomaten, frischem Babyspinat und geschmolzenem Mozzarella.",
+    "image": "images/pesto-panini-mit-grillgemuese.webp",
+    "time": 25,
+    "cost": 3.20,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen",
+        "Snacks"
+    ],
+    "cuisines": [
+        "Mediterran",
+        "Italienisch"
+    ],
+    "tags": [],
+    "ingredients": [
+        {
+            "name": "Ciabatta-Brötchen",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Backwaren"
+        },
+        {
+            "name": "Aubergine",
+            "amount": 250,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Zucchini",
+            "amount": 200,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Getrocknete Tomaten in Öl, abgetropft",
+            "amount": 60,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Babyspinat",
+            "amount": 30,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Mozzarella mit mikrobiellem Lab",
+            "amount": 125,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Basilikumpesto, vegetarisch",
+            "amount": 60,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        }
+    ],
+    "instructions": [
+        "Die Aubergine und die Zucchini waschen und der Länge nach in dünne Scheiben schneiden.",
+        "Die Gemüsescheiben mit einem Großteil des Olivenöls bestreichen und mit Salz und Pfeffer würzen.",
+        "Eine Grillpfanne bei mittlerer Hitze vorheizen. Die Auberginen- und Zucchinischeiben etwa 3 bis 4 Minuten pro Seite grillen, bis sie weich sind und schöne Röstaromen entwickelt haben.",
+        "Den Mozzarella abtropfen lassen und in Scheiben schneiden. Den Babyspinat waschen und trocken schütteln. Die getrockneten Tomaten abtropfen lassen.",
+        "Die Ciabatta-Brötchen halbieren und beide Schnittflächen großzügig mit Basilikumpesto bestreichen.",
+        "Die unteren Brötchenhälften mit gegrillter Aubergine, Zucchini, Mozzarella, getrockneten Tomaten und Babyspinat belegen.",
+        "Die oberen Brötchenhälften aufsetzen und die Außenseiten mit dem restlichen Olivenöl bestreichen.",
+        "Die Panini in einem Kontaktgrill etwa 3 bis 5 Minuten grillen. Alternativ in einer Grillpfanne von jeder Seite etwa 3 bis 5 Minuten braten und dabei leicht andrücken.",
+        "Sobald das Ciabatta goldbraun und knusprig ist und der Mozzarella geschmolzen ist, die Panini warm servieren.",
+        "Tipp: Ein paar Tropfen Balsamicocreme verleihen den Panini eine zusätzliche süßlich-würzige Note.",
+        "Alternativ können die getrockneten Tomaten durch gegrillte rote Paprika und der Babyspinat durch Rucola ersetzt werden.",
+        "Als Beilage eignen sich ein frischer Blattsalat oder eine cremige Tomaten-Basilikum-Suppe.",
+        "Beim Basilikumpesto darauf achten, dass kein Käse mit tierischem Lab enthalten ist."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 24,
+        "carbs": 64,
+        "fat": 40
+    },
+    "source": "https://www.instagram.com/p/DEXBtfbhEe3/"
 }]
