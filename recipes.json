@@ -1863,4 +1863,169 @@
         "fat": 30
     },
     "source": "https://www.instagram.com/reel/DHHCgsxM1qT/"
+},
+{
+    "id": "vegetarische-burritos-mit-guacamole",
+    "name": "Vegetarische Burritos mit Guacamole",
+    "description": "Knusprig gebratene Weizentortillas mit würzigem Tomatenreis, schwarzen Bohnen, Mais, geschmolzenem Cheddar, cremiger Guacamole und Crème fraîche.",
+    "image": "images/vegetarische-burritos-mit-guacamole.webp",
+    "time": 30,
+    "cost": 4.20,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Mexikanisch"
+    ],
+    "tags": [
+        "Proteinreich"
+    ],
+    "ingredients": [
+        {
+            "name": "Weizentortillas",
+            "amount": 4,
+            "unit": "Stück",
+            "category": "Backwaren"
+        },
+        {
+            "name": "Reis",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Zwiebeln",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 3,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Mais, abgetropft",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Schwarze Bohnen, abgetropft",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Passierte Tomaten",
+            "amount": 200,
+            "unit": "ml",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Kreuzkümmel, gemahlen",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Paprikapulver, edelsüß",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Knoblauchpulver",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chilipulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Avocado",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frischer Koriander",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Limette",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Chilischote",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Crème fraîche",
+            "amount": 100,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Cheddar mit mikrobiellem Lab",
+            "amount": 100,
+            "unit": "g",
+            "category": "Kühlregal"
+        }
+    ],
+    "instructions": [
+        "Den Reis nach Packungsanleitung garen.",
+        "Die Zwiebeln und den Knoblauch schälen und fein hacken. Die schwarzen Bohnen und den Mais in einem Sieb abspülen und abtropfen lassen.",
+        "Das Olivenöl in einer großen Pfanne bei mittlerer Hitze erhitzen. Die Hälfte der Zwiebeln und zwei Drittel des Knoblauchs darin glasig anbraten.",
+        "Kreuzkümmel, Paprikapulver, Knoblauchpulver und Chilipulver hinzufügen und etwa eine Minute mitbraten.",
+        "Die schwarzen Bohnen, den Mais und die passierten Tomaten hinzufügen und einige Minuten köcheln lassen.",
+        "Den gekochten Reis unterheben und alles gründlich vermengen. Falls die Mischung zu trocken ist, einen kleinen Schuss Wasser hinzufügen. Mit Salz und Pfeffer abschmecken und köcheln lassen, bis eine saftige, aber nicht zu flüssige Füllung entsteht.",
+        "Für die Guacamole die Avocados halbieren, entkernen und das Fruchtfleisch mit einer Gabel zerdrücken.",
+        "Die Chilischote entkernen und fein hacken. Den Koriander ebenfalls fein hacken und die Limette auspressen.",
+        "Die Avocados mit den restlichen Zwiebeln, dem restlichen Knoblauch, Koriander, Chilischote und Limettensaft vermengen. Mit Salz und Pfeffer abschmecken.",
+        "Den Cheddar reiben und die Weizentortillas kurz in einer Pfanne erwärmen, damit sie sich leichter aufrollen lassen.",
+        "Jede Tortilla mit Crème fraîche bestreichen und mittig mit der Reis-Bohnen-Mischung, geriebenem Cheddar und Guacamole belegen.",
+        "Die seitlichen Ränder der Tortillas nach innen klappen und die Burritos möglichst fest aufrollen.",
+        "Die Burritos mit der Naht nach unten in eine Pfanne ohne zusätzliches Öl legen und bei mittlerer Hitze von beiden Seiten jeweils 2 bis 3 Minuten goldbraun anbraten, bis der Cheddar geschmolzen ist.",
+        "Die Burritos schräg halbieren und warm servieren.",
+        "Tipp: Übrig gebliebene Guacamole oder Crème fraîche als Dip zu den Burritos reichen. Wer es weniger scharf mag, reduziert die Menge an Chili."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 42,
+        "carbs": 160,
+        "fat": 65
+    },
+    "source": "https://www.instagram.com/reel/DSLA38viIcm/"
 }]
