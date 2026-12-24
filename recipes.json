@@ -1757,4 +1757,110 @@
         "fat": 40
     },
     "source": "https://www.instagram.com/p/DEXBtfbhEe3/"
+},
+{
+    "id": "karotten-couscous-taler-mit-feta",
+    "name": "Karotten-Couscous-Taler mit Feta",
+    "description": "Goldbraun gebratene, leicht pikante Karotten-Couscous-Taler mit einem weichen Fetakern und frischer Kresse. Außen knusprig, innen saftig und würzig.",
+    "image": "images/karotten-couscous-taler-mit-feta.webp",
+    "time": 30,
+    "cost": 1.90,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen",
+        "Snacks"
+    ],
+    "cuisines": [
+        "Orientalisch",
+        "Mediterran"
+    ],
+    "tags": [
+        "Proteinreich",
+        "Wenige Zutaten",
+        "Meal Prep"
+    ],
+    "ingredients": [
+        {
+            "name": "Couscous",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Karotten",
+            "amount": 400,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Feta mit mikrobiellem Lab",
+            "amount": 100,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Weizenmehl",
+            "amount": 50,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Eier",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Salz",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Chilipulver",
+            "amount": 0.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Frische Kresse",
+            "amount": 10,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Wasser",
+            "amount": 150,
+            "unit": "ml",
+            "category": "Sonstiges"
+        }
+    ],
+    "instructions": [
+        "Den Couscous mit kochendem Wasser übergießen und abgedeckt etwa 5 Minuten oder nach Packungsanleitung quellen lassen. Anschließend mit einer Gabel auflockern und etwas abkühlen lassen.",
+        "Die Karotten schälen und fein raspeln. Falls sie sehr viel Flüssigkeit abgeben, leicht ausdrücken.",
+        "Den Couscous zusammen mit den geraspelten Karotten, dem Mehl, den Eiern, Salz und Chilipulver in eine Schüssel geben und gründlich vermengen.",
+        "Den Feta in kleine, flache Stücke schneiden.",
+        "Jeweils etwas von der Karotten-Couscous-Masse in die Hand nehmen, fest zusammendrücken und eine kleine Mulde hineindrücken.",
+        "Ein Stück Feta in die Mulde legen, mit etwas weiterer Masse bedecken und zu einem kompakten, flachen Taler formen. Den Feta vollständig umschließen.",
+        "Das Olivenöl in einer Pfanne bei mittlerer Hitze erhitzen.",
+        "Die Taler insgesamt etwa 15 Minuten von beiden Seiten goldbraun und knusprig braten. Dabei vorsichtig wenden und darauf achten, dass die Masse vollständig durchgegart ist.",
+        "Die fertigen Taler auf einem Teller anrichten und mit frischer Kresse bestreuen.",
+        "Tipp: Sollte die Masse zu feucht sein oder auseinanderfallen, etwas zusätzliches Mehl unterheben. Ist sie dagegen zu trocken, etwas verquirltes Ei hinzufügen.",
+        "Die Taler schmecken auch mit einem frischen Kräuter-Joghurt-Dip oder einem kleinen Beilagensalat.",
+        "Für Meal Prep die fertig gebratenen Taler abkühlen lassen, im Kühlschrank aufbewahren und vor dem Servieren erneut in der Pfanne erwärmen."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 28,
+        "carbs": 85,
+        "fat": 30
+    },
+    "source": "https://www.instagram.com/reel/DHHCgsxM1qT/"
 }]
