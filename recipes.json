@@ -2184,4 +2184,126 @@
         "fat": 42
     },
     "source": "https://www.instagram.com/reel/CvpVZ53qn48/"
+},
+{
+    "id": "cremige-dumpling-suppe",
+    "name": "Cremige Dumpling Suppe",
+    "description": "Aromatische Kokos-Curry-Suppe mit vegetarischen Gyoza, knackigen Zuckerschoten, Pak Choi, Champignons und buntem Gemüse, verfeinert mit Miso und schwarzem Sesam.",
+    "image": "images/cremige-dumpling-suppe.webp",
+    "time": 15,
+    "cost": 3.90,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen",
+        "Suppen"
+    ],
+    "cuisines": [
+        "Asiatisch"
+    ],
+    "tags": [
+        "Vegan",
+        "One Pot"
+    ],
+    "ingredients": [
+        {
+            "name": "Vegane Gemüse-Gyoza (TK)",
+            "amount": 300,
+            "unit": "g",
+            "category": "Tiefkühlprodukte"
+        },
+        {
+            "name": "Pak Choi",
+            "amount": 200,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Braune Champignons",
+            "amount": 150,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Karotten",
+            "amount": 100,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Paprika",
+            "amount": 75,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Zuckerschoten",
+            "amount": 100,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Frühlingszwiebeln",
+            "amount": 6,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Currypaste, vegan",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Misopaste",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Gemüsebrühe",
+            "amount": 400,
+            "unit": "ml",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Kokosmilch",
+            "amount": 200,
+            "unit": "ml",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Schwarzer Sesam",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Sojasoße",
+            "amount": 3,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        }
+    ],
+    "instructions": [
+        "Den Pak Choi gründlich waschen und der Länge nach achteln.",
+        "Die Champignons putzen und vierteln. Die Karotten schälen und grob raspeln oder mit einem Sparschäler in feine Streifen schneiden.",
+        "Die Paprika waschen, entkernen und in dünne Streifen schneiden. Die Zuckerschoten waschen und die Frühlingszwiebeln in feine Ringe schneiden.",
+        "Die Gemüsebrühe, Kokosmilch und rote Currypaste in einen großen Topf geben und gründlich verrühren.",
+        "Die Gyoza, den Pak Choi, die Champignons, die Karotten und die Paprika hinzufügen.",
+        "Alles aufkochen und bei mittlerer Hitze sanft köcheln lassen, bis die Gyoza entsprechend der Packungsanleitung vollständig gegart sind.",
+        "Etwa 2 bis 3 Minuten vor Ende der Garzeit die Zuckerschoten und einen Großteil der Frühlingszwiebeln hinzufügen. Das Gemüse soll noch leicht bissfest bleiben.",
+        "Den Topf vom Herd nehmen. Die Misopaste mit etwas heißer Brühe in einer kleinen Schale glatt rühren und anschließend unter die Suppe mischen.",
+        "Die Suppe nach Geschmack mit Sojasoße abschmecken.",
+        "Auf tiefe Teller oder Schüsseln verteilen und mit schwarzem Sesam sowie den restlichen Frühlingszwiebeln garnieren.",
+        "Tipp: Wer es besonders scharf mag, kann die Suppe zusätzlich mit etwas knusprigem Chiliöl verfeinern.",
+        "Für die vegane Variante darauf achten, dass die Gyoza, die Currypaste und die Misopaste keine tierischen Zutaten enthalten."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 19,
+        "carbs": 65,
+        "fat": 29
+    },
+    "source": "https://www.instagram.com/reel/DG8hdHyoVS4/"
 }]
