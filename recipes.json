@@ -1506,4 +1506,152 @@
         "fat": 56
     },
     "source": "https://www.instagram.com/reel/Da0AqPlMb_W/"
+},
+{
+    "id": "vegetarische-quesadillas-mit-bohnen-und-gemuese",
+    "name": "Vegetarische Quesadillas mit Bohnen und Gemüse",
+    "description": "Knusprig gebratene Weizentortillas mit einer würzigen Füllung aus Kidneybohnen, Mais, roter Paprika und geschmolzenem Cheddar. Dazu ein erfrischender Limetten-Knoblauch-Joghurt-Dip.",
+    "image": "images/vegetarische-quesadillas-mit-bohnen-und-gemuese.webp",
+    "time": 20,
+    "cost": 2.60,
+    "portions": 2,
+    "categories": [
+        "Mittagessen",
+        "Abendessen"
+    ],
+    "cuisines": [
+        "Mexikanisch"
+    ],
+    "tags": [
+        "Proteinreich"
+    ],
+    "ingredients": [
+        {
+            "name": "Weizentortillas",
+            "amount": 2,
+            "unit": "Stück",
+            "category": "Backwaren"
+        },
+        {
+            "name": "Kidneybohnen, abgetropft",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Mais, abgetropft",
+            "amount": 150,
+            "unit": "g",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Rote Zwiebeln",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Knoblauch",
+            "amount": 2,
+            "unit": "Zehen",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Rote Paprika",
+            "amount": 75,
+            "unit": "g",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Kreuzkümmel, gemahlen",
+            "amount": 1.5,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Paprikapulver, rosenscharf",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Paprikapulver, edelsüß",
+            "amount": 1,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Oregano, getrocknet",
+            "amount": 2,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Tomatenmark",
+            "amount": 1,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Wasser",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Sonstiges"
+        },
+        {
+            "name": "Cheddar mit mikrobiellem Lab",
+            "amount": 150,
+            "unit": "g",
+            "category": "Kühlregal"
+        },
+        {
+            "name": "Limette",
+            "amount": 1,
+            "unit": "Stück",
+            "category": "Obst & Gemüse"
+        },
+        {
+            "name": "Salz",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Schwarzer Pfeffer",
+            "amount": 0.25,
+            "unit": "TL",
+            "category": "Gewürze"
+        },
+        {
+            "name": "Olivenöl",
+            "amount": 2,
+            "unit": "EL",
+            "category": "Vorratsprodukte"
+        },
+        {
+            "name": "Griechischer Joghurt",
+            "amount": 150,
+            "unit": "g",
+            "category": "Kühlregal"
+        }
+    ],
+    "instructions": [
+        "Kidneybohnen und Mais in ein Sieb geben, gründlich abspülen und abtropfen lassen.",
+        "Die rote Zwiebel und den Knoblauch schälen und fein hacken. Die Paprika waschen, entkernen und in kleine Würfel schneiden.",
+        "Die Hälfte des Olivenöls in einer Pfanne erhitzen. Zwiebeln, die Hälfte des Knoblauchs und die Paprikawürfel etwa 2 Minuten anbraten.",
+        "Kreuzkümmel, beide Sorten Paprikapulver, Oregano, Tomatenmark und Wasser hinzufügen und gründlich verrühren.",
+        "Kidneybohnen und Mais unterheben und kurz mitbraten.",
+        "Die Füllung in eine Schüssel geben. Den geriebenen Cheddar und etwas Limettensaft hinzufügen, vermengen und mit Salz und Pfeffer abschmecken.",
+        "Die Füllung gleichmäßig auf jeweils einer Hälfte der Weizentortillas verteilen. Die andere Hälfte darüberklappen und leicht andrücken.",
+        "Die Pfanne auswischen und das restliche Olivenöl darin erhitzen. Die Quesadillas bei mittelhoher Hitze etwa 2 Minuten pro Seite goldbraun und knusprig braten, bis der Käse geschmolzen ist.",
+        "Für den Joghurt-Dip den griechischen Joghurt mit dem restlichen Knoblauch, Limettensaft und einer Prise des Salzes verrühren.",
+        "Die fertigen Quesadillas halbieren und zusammen mit dem Limetten-Knoblauch-Joghurt-Dip warm servieren."
+    ],
+    "nutrition": {
+        "calories": null,
+        "protein": 36,
+        "carbs": 63,
+        "fat": 43
+    },
+    "source": "https://www.instagram.com/p/DOTMqOCCAtI/"
 }]
